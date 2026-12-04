@@ -1,0 +1,27 @@
+/data/
+/outputs/
+.venv/
+/task/
+LATER.md
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.env
+.env.*
+~$*
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+/coverage.xml
+/coverage.json
+/coverage.lcov
+/htmlcov/
+/dist/
+
+# Local agents and skills; they include a copy of the brief from task/
+/.claude/
+
+# Slide and figure builders, drafts and working charts: local only; the deliverables are in findings/
+/reports/
